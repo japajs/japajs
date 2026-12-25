@@ -1,16 +1,18 @@
-## Hi there 👋
+# Cleiton Salazar
 
-<!--
-**japajs/japajs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de suporte em Caldas Novas (GO). Crio sistemas sob medida com IA para negócios locais.
 
-Here are some ideas to get you started:
+## O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Sistemas sob medida com IA
+- Atendimento organizado com IA
+- Gestão e suporte a sistemas
+
+## Trabalhos
+
+Portfólio com trabalhos reais: [cleitonsalazar.online](https://cleitonsalazar.online)
+
+## Contato
+
+- Instagram: [@cleitonsalazargomes](https://www.instagram.com/cleitonsalazargomes/)
+- LinkedIn: [linkedin.com/in/cleiton-salazar](https://www.linkedin.com/in/cleiton-salazar)
